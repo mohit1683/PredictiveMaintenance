@@ -45,10 +45,10 @@ jobs:
         with:
           name: data-splits
           path: |
-            master/data/Xtrain.csv
-            master/data/Xtest.csv
-            master/data/ytrain.csv
-            master/data/ytest.csv
+            Xtrain.csv
+            Xtest.csv
+            ytrain.csv
+            ytest.csv
 
   model-traning:
     needs: data-prep
