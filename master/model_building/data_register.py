@@ -1,3 +1,4 @@
+import pandas as pd
 
 # Define the expected columns in the schema
 expected_columns = [
