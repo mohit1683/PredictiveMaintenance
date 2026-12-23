@@ -27,10 +27,10 @@ Xtrain, Xtest, ytrain, ytest = train_test_split(
     X, y, test_size=0.2, random_state=42, stratify=y
 )
 
-Xtrain.to_csv("PredictiveMaintenance/master/data/Xtrain.csv", index=False)
-Xtest.to_csv("PredictiveMaintenance/master/data/Xtest.csv", index=False)
-ytrain.to_csv("PredictiveMaintenance/master/data/ytrain.csv", index=False)
-ytest.to_csv("PredictiveMaintenance/master/data/ytest.csv", index=False)
+Xtrain.to_csv("master/data/Xtrain.csv", index=False)
+Xtest.to_csv("master/data/Xtest.csv", index=False)
+ytrain.to_csv("master/data/ytrain.csv", index=False)
+ytest.to_csv("master/data/ytest.csv", index=False)
 
 print("Data prepared: train/test splits written.")
 print("ProdTaken distribution in train:")
