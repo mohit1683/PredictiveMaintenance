@@ -10,7 +10,7 @@ expected_columns = [
   'Engine Condition'
 ]
 
-RAW_PATH = "PredictiveMaintenance/master/data/engine_data.csv"
+RAW_PATH = "master/data/engine_data.csv"
 
 # Load the raw dataset. A small number of rows contain an app name with an
 # unescaped embedded quote (e.g. Retro Arcade "Classic" Games), which breaks
