@@ -1,7 +1,7 @@
 import pandas as pd
 from sklearn.model_selection import train_test_split
 
-df = pd.read_csv("PredictiveMaintenance/master/data/engine_data.csv")
+df = pd.read_csv("master/data/engine_data.csv")
 #df = copy_engine_ds.copy()
 # Data Cleaning
 # Remove any row duplicates if they exist
