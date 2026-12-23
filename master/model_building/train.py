@@ -17,11 +17,11 @@ mlflow.set_tracking_uri("http://localhost:5000")
 # Set the name for the experiment
 mlflow.set_experiment("predcitive_analysis")
 
-# Xtrain/Xtest/ytrain/ytest are downloaded from the previous job's artifact
-Xtrain = pd.read_csv("Xtrain.csv")
-Xtest  = pd.read_csv("Xtest.csv")
-ytrain = pd.read_csv("ytrain.csv").squeeze()
-ytest  = pd.read_csv("ytest.csv").squeeze()
+# X_train/X_test/y_train/y_test are downloaded from the previous job's artifact
+X_train = pd.read_csv("Xtrain.csv")
+X_test  = pd.read_csv("Xtest.csv")
+y_train = pd.read_csv("ytrain.csv").squeeze()
+y_test  = pd.read_csv("ytest.csv").squeeze()
 
 #Define the param_grid_xg as per the best parameters we got during tunning XGBoost classifier
 param_grid_xg = {
@@ -84,7 +84,7 @@ with mlflow.start_run(run_name="Tuned_XGBoost"):
     )
      # Save the model next to app.py so the Streamlit app can load it directly,
     # and log it as an MLflow artifact for traceability
-    model_path = "PredictiveMaintenance/master/deployment/best_engine_prediction_model_v1.joblib"
+    model_path = "master/deployment/best_engine_prediction_model_v1.joblib"
     joblib.dump(best_xg_model, model_path)
     mlflow.log_artifact(model_path, artifact_path="model")
     print(f"Model saved to {model_path}")
