@@ -16,8 +16,8 @@ from sklearn.metrics import (
     confusion_matrix,
     roc_auc_score,
     ConfusionMatrixDisplay,
-    infer_signature
 )
+from mlflow.models import infer_signature
 # for model serialization and experiment tracking
 import joblib
 import mlflow
