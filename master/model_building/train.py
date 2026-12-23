@@ -17,10 +17,10 @@ mlflow.set_tracking_uri("http://localhost:5000")
 mlflow.set_experiment("predcitive_analysis")
 
 # Xtrain/Xtest/ytrain/ytest are downloaded from the previous job's artifact
-Xtrain = pd.read_csv("PredictiveMaintenance/master/data/Xtrain.csv")
-Xtest  = pd.read_csv("PredictiveMaintenance/master/data/Xtest.csv")
-ytrain = pd.read_csv("PredictiveMaintenance/master/data/ytrain.csv").squeeze()
-ytest  = pd.read_csv("PredictiveMaintenance/master/data/ytest.csv").squeeze()
+Xtrain = pd.read_csv("master/data/Xtrain.csv")
+Xtest  = pd.read_csv("master/data/Xtest.csv")
+ytrain = pd.read_csv("master/data/ytrain.csv").squeeze()
+ytest  = pd.read_csv("master/data/ytest.csv").squeeze()
 
 #Define the param_grid_xg as per the best parameters we got during tunning XGBoost classifier
 param_grid_xg = {
