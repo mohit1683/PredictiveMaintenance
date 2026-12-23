@@ -43,10 +43,10 @@ def validate_dataset_schema(df):
     print(f"Total Columns: {df.shape[1]}")
 
     print("\n--- Data Info & Types ---")
-    display(df.info())
+    print(df.info())
 
     print("\n--- Null Value Summary ---")
-    display(df.isnull().sum())
+    print(df.isnull().sum())
 
     print("\n=== VALIDATION COMPLETED ===")
 
