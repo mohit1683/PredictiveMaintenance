@@ -51,7 +51,7 @@ def validate_dataset_schema(df):
     print("\n=== VALIDATION COMPLETED ===")
 
 # Validate the loaded dataset
-RAW_PATH = "PredictiveMaintenance/master/data/predictive_maintenance.csv"
+RAW_PATH = "PredictiveMaintenance/master/data/engine_data.csv"
 engine_ds = pd.read_csv(RAW_PATH)
 rows_before = engine_ds.shape[0]
 try:
